@@ -1,3 +1,4 @@
+from .amp import GradScaler, autocast
 from .runtime import (
     empty_cache,
     get_backend,
@@ -7,23 +8,28 @@ from .runtime import (
     get_device_type,
     get_onnx_provider,
     get_rng_state,
-    get_rng_state_key,
+    get_rng_state_all,
     get_stream_context,
+    get_torch_npu_import_error,
     has_tensorrt_support,
     is_accelerator_available,
     is_cuda,
     is_npu,
     manual_seed_all,
     max_memory_allocated,
+    set_device,
     set_rng_state,
+    set_rng_state_all,
+    setup_device,
     supports_fp16,
     synchronize,
 )
-from .amp import GradScaler, autocast
 
 __version__ = "0.1.0"
 
 __all__ = [
+    "GradScaler",
+    "autocast",
     "empty_cache",
     "get_backend",
     "get_current_device",
@@ -32,17 +38,19 @@ __all__ = [
     "get_device_type",
     "get_onnx_provider",
     "get_rng_state",
-    "get_rng_state_key",
+    "get_rng_state_all",
     "get_stream_context",
+    "get_torch_npu_import_error",
     "has_tensorrt_support",
     "is_accelerator_available",
     "is_cuda",
     "is_npu",
     "manual_seed_all",
     "max_memory_allocated",
+    "set_device",
     "set_rng_state",
+    "set_rng_state_all",
+    "setup_device",
     "supports_fp16",
     "synchronize",
-    "GradScaler",
-    "autocast",
 ]
