@@ -7,13 +7,18 @@ name = "salmonn_devicecore"
 version = "0.1.0"
 description = "Runtime helpers for CUDA and NPU device handling."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9,<3.12"
 dependencies = [
-    "torch",
+    "torch==2.7.1",
+    "torch-npu==2.7.1",
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: POSIX :: Linux",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 
