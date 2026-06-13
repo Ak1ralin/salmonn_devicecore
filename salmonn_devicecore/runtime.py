@@ -211,6 +211,9 @@ def get_onnx_provider():
         if provider in available_providers:
             return provider
 
+    if "CPUExecutionProvider" in available_providers:
+        return "CPUExecutionProvider"
+
     expected = ", ".join(preferred_providers)
     available = ", ".join(sorted(available_providers)) if available_providers else "none"
     raise RuntimeError(

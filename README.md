@@ -43,7 +43,7 @@ or `setup_device(device)` when the current process should bind to a specific acc
 
 `torch_npu` is imported during backend detection. If it is installed but fails to import, `get_torch_npu_import_error()` returns the captured exception for debugging.
 
-`get_onnx_provider()` raises when ONNX Runtime is missing or no compatible execution provider is available.
+`get_onnx_provider()` falls back to `CPUExecutionProvider` when the preferred accelerator provider is unavailable, and raises when ONNX Runtime is missing or no compatible execution provider is available.
 
 Backend defaults:
 - NPU: `hccl`
@@ -54,3 +54,4 @@ ONNX Runtime provider preference:
 - NPU: `CANNExecutionProvider`
 - CUDA: `TensorrtExecutionProvider`, then `CUDAExecutionProvider`
 - CPU: `CPUExecutionProvider`
+- Fallback: `CPUExecutionProvider`
