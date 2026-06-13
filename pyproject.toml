@@ -4,14 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "salmonn_devicecore"
-version = "0.1.0"
+version = "0.1.1"
 description = "Runtime helpers for CUDA and NPU device handling."
 readme = "README.md"
 requires-python = ">=3.9,<3.12"
-dependencies = [
-    "torch==2.7.1",
-    "torch-npu==2.7.1",
-]
+dependencies = []
 classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
